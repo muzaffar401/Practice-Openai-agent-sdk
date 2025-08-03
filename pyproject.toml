@@ -1,0 +1,11 @@
+[project]
+name = "practice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openai-agents[voice]>=0.2.3",
+    "rich>=14.1.0",
+    "sounddevice>=0.5.2",
+]
